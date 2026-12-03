@@ -11,7 +11,7 @@ title: Lecture notes
 2. **Deep neural networks** — [link](https://drive.google.com/file/d/1HIgk3xACEN2G_l6e-_JdQ2q3J0Ol9msg/view?usp=sharing)
 3. **Convolutional neural networks** — [link](https://drive.google.com/file/d/1NCwQzIg9z40FFOPaj-BQb2dkAgKDq9cj/view?usp=sharing)
 4. **Group-equivariant neural networks** — [link](https://drive.google.com/file/d/18qBoRaCrdJoNQ7622LJigwYwUGaCkaFq/view?usp=sharing)
-5. **Graph neural networks** — link to be updated
+5. **Graph neural networks** — [link](https://drive.google.com/file/d/1uP0gz0vB9X29r6hAtjsOH9uBw2T3Lv1p/view?usp=sharing)
 6. **Physics-informed neural networks** — link to be updated
 7. **Operator learning** — link to be updated
 8. **Autoencoders and generative models** — link to be updated
