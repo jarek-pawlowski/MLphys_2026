@@ -1,78 +1,82 @@
 ---
 layout: default
-title: "Lab 4 — Physics-Informed Neural Networks"
+title: "Lab 4 — Physics-Informed Neural Networks and Operator Learning"
 ---
 
-# Lab 4 — Physics-Informed Neural Networks
+# Lab 4 — Physics-Informed Neural Networks and Operator Learning
 
 ## Goals
 
 After completing this laboratory you should be able to:
 
 - use automatic differentiation to evaluate derivatives;
-- construct a physics-informed loss;
-- solve a differential equation with a neural network;
-- compare data-driven and physics-informed training.
-
+- construct physics-informed loss functions for differential equations;
+- understand the difference between learning a solution and learning a solution operator;
+- compare supervised and physics-informed learning.
 
 ---
 
 ## 1. Preparation
 
-Review the corresponding lecture material before the class. Any additional prerequisites and short theoretical notes should be listed here.
+Review:
+
+- ordinary and partial differential equations, initial and boundary conditions;
+- finite differences and automatic differentiation;
+- physics-informed neural networks (PINNs);
+- operator learning and the DeepONet architecture.
 
 ---
 
 ## 2. Environment
 
-Recommended environment:
+The notebooks use:
 
-- Python 3.11+
+- Python 3
 - NumPy
 - Matplotlib
-- PyTorch (where applicable)
-- scikit-learn / additional packages when specified in the notebook
+- PyTorch
 
-The final Fall 2026 notebook should run from top to bottom in a clean environment.
-
----
-
-## 3. Exercises
-
-### Exercise 1 — Automatic differentiation
-
-**Task.** Instructions to be updated while revising and re-running the Fall 2026 notebook.
-
-### Exercise 2 — ODE/PDE residual
-
-**Task.** Instructions to be updated while revising and re-running the Fall 2026 notebook.
-
-### Exercise 3 — PINN training
-
-**Task.** Instructions to be updated while revising and re-running the Fall 2026 notebook.
-
-### Exercise 4 — Validation against a reference solution
-
-**Task.** Instructions to be updated while revising and re-running the Fall 2026 notebook.
+GPU is recommended.
 
 ---
 
-## 4. Questions
+## 3. Experiments
 
-Conceptual questions will be updated together with the notebook. They should focus on interpretation rather than only reproducing numerical results.
+During the laboratory, we introduce both approaches:
 
----
-
-## 5. Optional task
-
-An optional extension can be used for students who finish the main exercises early.
+- **PINNs:** solving the RLC circuit equation using a physics-informed neural network;
+- **Operator learning:** training a supervised DeepONet to learn the solution operator of the one-dimensional Poisson equation.
 
 ---
 
-## 6. Notebook
+## 4. Tasks
 
-Notebook: [`lab05.ipynb`](lab05.ipynb)
+**Choose one of the following two sets of tasks.** Detailed instructions are provided in the corresponding notebook.
 
-> **Fall 2026 status:** template prepared; notebook still needs verification/update.
+### Option A — Physics-Informed Neural Networks
 
-[← Laboratory list](../) · [Course page]({{ site.baseurl }}/)
+- Compare finite differences and automatic differentiation in terms of prediction accuracy, physics loss and training time.
+- Extend the PINN methodology to solve the (1+1)D time-dependent Schrödinger equation in an infinite potential well.
+
+### Option B — Operator Learning (DeepONet)
+
+- Improve the accuracy of the supervised DeepONet by tuning its hyperparameters.
+- Implement physics-informed training without using exact solutions as training targets.
+- Compare the accuracy and training time of both approaches. Design and carry out experiments to investigate their generalization capabilities.
+
+---
+
+## 5. Questions
+
+- What is the difference between a PINN and a physics-informed DeepONet?
+- Does a small physics loss guarantee an accurate solution?
+- Does incorporating physical constraints improve generalization?
+
+---
+
+## 6. Notebooks
+
+- PINNs: [`pinns.ipynb`](pinns.ipynb)
+- Operator learning: [`DeepONet_lab.ipynb`](DeepONet_lab.ipynb)
+
+[← Laboratory list](../) · [Course page](https://jarek-pawlowski.github.io/MLphys_2026)

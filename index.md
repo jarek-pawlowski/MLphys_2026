@@ -20,7 +20,7 @@ The course introduces modern machine-learning methods with emphasis on applicati
 3. [Convolutional neural networks](https://drive.google.com/file/d/1NCwQzIg9z40FFOPaj-BQb2dkAgKDq9cj/view?usp=sharing)
 4. [Group-equivariant neural networks](https://drive.google.com/file/d/18qBoRaCrdJoNQ7622LJigwYwUGaCkaFq/view?usp=sharing)
 5. [Graph neural networks](https://drive.google.com/file/d/1uP0gz0vB9X29r6hAtjsOH9uBw2T3Lv1p/view?usp=sharing)
-6. Physics-informed neural networks
+6. [Physics-informed neural networks](https://drive.google.com/file/d/1VTdKUln51qUQpPB9JRFyHzTUl192wHw6/view?usp=sharing)
 7. Operator learning
 8. Autoencoders and generative models
 9. Attention and transformers
