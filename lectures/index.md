@@ -13,7 +13,7 @@ title: Lecture notes
 4. **Group-equivariant neural networks** — [link](https://drive.google.com/file/d/18qBoRaCrdJoNQ7622LJigwYwUGaCkaFq/view?usp=sharing)
 5. **Graph neural networks** — [link](https://drive.google.com/file/d/1uP0gz0vB9X29r6hAtjsOH9uBw2T3Lv1p/view?usp=sharing)
 6. **Physics-informed neural networks** — [link](https://drive.google.com/file/d/1VTdKUln51qUQpPB9JRFyHzTUl192wHw6/view?usp=sharing)
-7. **Operator learning** — link to be updated
+7. **Operator learning** — [link](https://drive.google.com/file/d/14JjiBuwC2Tqe1OiG92SsP40N_vTArW08/view?usp=sharing)
 8. **Autoencoders and generative models** — link to be updated
 9. **Attention and transformers** — link to be updated
 
